@@ -21,7 +21,7 @@ During lunch, Priya jots down a few things she’s grateful for on a napkin. Lat
 
 ### Afternoon
 
-After a busy day, Priya reflects on a kind gesture from her neighbor who brought her homemade cookies. “That was so sweet of her,” Priya thinks.She wants to write it down but forgets by the time she gets home.
+After a busy day, Priya reflects on a kind gesture from her neighbor who brought her homemade cookies. “That was so sweet of her,” Priya thinks. She wants to write it down but forgets by the time she gets home.
 
 ### Evening
 
@@ -37,6 +37,10 @@ This software must provide Priya with an easy to use, easy to access digital spa
 
 ## Use Cases
 
-This is a list of use cases
+1. UC1: Create a gratitude entry
+2. UC2: View past entries
+3. UC3: Edit or delete a past entry
+4. UC4: Daily reminder to add a journal entry
+5. UC5: Search or filter entries
 
 -------------------------------------------------------------------------------------------
