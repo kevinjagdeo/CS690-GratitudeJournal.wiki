@@ -31,7 +31,7 @@ Before bed, Priya thinks about starting a journaling routine but feels daunted b
 
 ## Business Requirement
 
-Some text here for the business requirement.
+This software must provide Priya with an easy to use, easy to access digital space to capture, organize and review daily gratitude entries so that she can build a consistent habit and feel more positive over time.
 
 -------------------------------------------------------------------------------------------
 
