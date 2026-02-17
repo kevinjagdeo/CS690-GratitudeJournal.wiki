@@ -5,7 +5,7 @@ _This project is completed by Kevin Jagdeo._
 
 
 
-# Scenario: A Day in the Life of Priya 
+## Scenario: A Day in the Life of Priya 
 
 ### Morning
 
@@ -26,3 +26,17 @@ After a busy day, Priya reflects on a kind gesture from her neighbor who brought
 ### Evening
 
 Before bed, Priya thinks about starting a journaling routine but feels daunted by the idea of keeping a physical notebook. “If I could just log a few thoughts digitally every day, I’d feel more positive,” she resolves.
+
+-------------------------------------------------------------------------------------------
+
+## Business Requirement
+
+Some text here for the business requirement.
+
+-------------------------------------------------------------------------------------------
+
+## Use Cases
+
+This is a list of use cases
+
+-------------------------------------------------------------------------------------------
