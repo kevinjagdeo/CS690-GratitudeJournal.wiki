@@ -17,7 +17,7 @@ At work, Priya’s colleague suggests keeping a gratitude journal. “I write do
 
 ### Lunch
 
-During lunch, Priya jots down a few thingsshe’sgrateful for on a napkin. Later, when she tries to recall them, the napkin is nowhere to be found. “I wish I had a single place to keep all these thoughts,” she mutters.
+During lunch, Priya jots down a few things she’s grateful for on a napkin. Later, when she tries to recall them, the napkin is nowhere to be found. “I wish I had a single place to keep all these thoughts,” she mutters.
 
 ### Afternoon
 
