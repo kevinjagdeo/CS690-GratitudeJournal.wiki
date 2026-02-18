@@ -79,3 +79,9 @@ _A first time user should be able to create and save a new entry without any tra
 _All entries that are created, edited or deleted should be written to storage immediately. In addition, data must remain available even after software shutdown and restart._
 
 -------------------------------------------------------------------------------------------
+
+## Constraints ##
+
+**1. The UI will be console based**
+
+**2. You have to use the latest version of dotnet (10 currently)**
