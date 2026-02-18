@@ -37,10 +37,28 @@ This software must provide Priya with an easy to use, easy to access digital spa
 
 ## Use Cases
 
-1. UC1: Create a gratitude entry
-2. UC2: View past entries
-3. UC3: Edit or delete a past entry
-4. UC4: Daily reminder to add a journal entry
-5. UC5: Search or filter entries
+**1. UC1: Create a gratitude entry**
+* FR1.1: New entry form
+* FR1.2: Save entry
+* FR1.3: Validate entry
+
+**2. UC2: View past entries**
+* FR2.1: History list
+* FR2.2: Sort entries by date
+
+**3. UC3: Edit or delete a past entry**
+* FR3.1: Open existing entry
+* FR3.2: Edit entry
+* FR3.3: Delete entry
+
+**4. UC4: Daily reminder to add a journal entry**
+* FR4.1: Configure reminder time
+* FR4.2: Trigger notification
+* FR4.3: Open current date on click/tap
+
+**5. UC5: Search or filter entries**
+* FR5.1: Keyword search
+* FR5.2: Date range filter
+* FR5.3: Combined filters
 
 -------------------------------------------------------------------------------------------
