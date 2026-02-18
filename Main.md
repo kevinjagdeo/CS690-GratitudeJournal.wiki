@@ -38,38 +38,38 @@ This software must provide Priya with an easy to use, easy to access digital spa
 ## Use Cases ##
 
 **1. UC1: Create a gratitude entry (P1)**
-* FR1.1: New entry form
-* FR1.2: Save entry
-* FR1.3: Validate entry
+* [FR1.1: New entry form](https://github.com/kevinjagdeo/CS690-FinalProject/issues/1)
+* [FR1.2: Save entry](https://github.com/kevinjagdeo/CS690-FinalProject/issues/2)
+* [FR1.3: Validate entry](https://github.com/kevinjagdeo/CS690-FinalProject/issues/3)
 
 
 > This use case is priority 1 because it is the main functionality of the software. Without the ability to create an entry, the software is useless.
 
 
 **2. UC2: View past entries (P1)**
-* FR2.1: History list
-* FR2.2: Sort entries by date
+* [FR2.1: History list](https://github.com/kevinjagdeo/CS690-FinalProject/issues/4)
+* [FR2.2: Sort entries by date](https://github.com/kevinjagdeo/CS690-FinalProject/issues/5)
 
 > This use case is priority 1 because it is essential for reflecting on the positives and enables the end user to build habits and feel gratitude throughout the day. This ties in to the business requirement.
 
 **3. UC3: Edit or delete a past entry (P2)**
-* FR3.1: Open existing entry
-* FR3.2: Edit entry
-* FR3.3: Delete entry
+* [FR3.1: Open existing entry](https://github.com/kevinjagdeo/CS690-FinalProject/issues/6)
+* [FR3.2: Edit entry](https://github.com/kevinjagdeo/CS690-FinalProject/issues/7)
+* [FR3.3: Delete entry](https://github.com/kevinjagdeo/CS690-FinalProject/issues/8)
 
 > This use case is priority 2 because although it isn't required to use the software, it enhances the overall experience for the end user. Editing and deleting entries would add to the quality of data (for example, typos), but does not impact the core functionality of capturing the gratitude entries.
 
 **4. UC4: Daily reminder to add a journal entry (P1)**
-* FR4.1: Configure reminder time
-* FR4.2: Trigger notification
-* FR4.3: Open current date on click/tap
+* [FR4.1: Configure reminder time](https://github.com/kevinjagdeo/CS690-FinalProject/issues/9)
+* [FR4.2: Trigger notification](https://github.com/kevinjagdeo/CS690-FinalProject/issues/10)
+* [FR4.3: Open current date on click/tap](https://github.com/kevinjagdeo/CS690-FinalProject/issues/11)
 
 > This use case is priority 1 because it directly solves the issue of forgetting to journal and building habits, one of the main business requirements.
 
 **5. UC5: Search or filter entries (P3)**
-* FR5.1: Keyword search
-* FR5.2: Date range filter
-* FR5.3: Combined filters
+* [FR5.1: Keyword search](https://github.com/kevinjagdeo/CS690-FinalProject/issues/12)
+* [FR5.2: Date range filter](https://github.com/kevinjagdeo/CS690-FinalProject/issues/13)
+* [FR5.3: Combined filters](https://github.com/kevinjagdeo/CS690-FinalProject/issues/14)
 
 > This use case is priority 3 because although it would be useful to have, it doesn't directly address the business requirement. 
 
