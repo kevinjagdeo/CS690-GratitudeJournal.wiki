@@ -37,46 +37,64 @@ This software must provide Priya with an easy to use, easy to access digital spa
 
 ## Use Cases ##
 
-**1. UC1: Create a gratitude entry**
+**1. UC1: Create a gratitude entry (P1)**
 * FR1.1: New entry form
 * FR1.2: Save entry
 * FR1.3: Validate entry
 
-**2. UC2: View past entries**
+
+> This use case is priority 1 because it is the main functionality of the software. Without the ability to create an entry, the software is useless.
+
+
+**2. UC2: View past entries (P1)**
 * FR2.1: History list
 * FR2.2: Sort entries by date
 
-**3. UC3: Edit or delete a past entry**
+> This use case is priority 1 because it is essential for reflecting on the positives and enables the end user to build habits and feel gratitude throughout the day. This ties in to the business requirement.
+
+**3. UC3: Edit or delete a past entry (P2)**
 * FR3.1: Open existing entry
 * FR3.2: Edit entry
 * FR3.3: Delete entry
 
-**4. UC4: Daily reminder to add a journal entry**
+> This use case is priority 2 because although it isn't required to use the software, it enhances the overall experience for the end user. Editing and deleting entries would add to the quality of data (for example, typos), but does not impact the core functionality of capturing the gratitude entries.
+
+**4. UC4: Daily reminder to add a journal entry (P1)**
 * FR4.1: Configure reminder time
 * FR4.2: Trigger notification
 * FR4.3: Open current date on click/tap
 
-**5. UC5: Search or filter entries**
+> This use case is priority 1 because it directly solves the issue of forgetting to journal and building habits, one of the main business requirements.
+
+**5. UC5: Search or filter entries (P3)**
 * FR5.1: Keyword search
 * FR5.2: Date range filter
 * FR5.3: Combined filters
 
+> This use case is priority 3 because although it would be useful to have, it doesn't directly address the business requirement. 
+
 
 ## Non-Functional Requirements (NFR) ##
 
-**1. Performance (Response time)**
+**1. Performance (P2)**
 
 _The software should display the full list of entries and search/filter results within 1 second for up to 1,000 entries._
 
+> This is priority 2 because it is important for reflection and user experience, but slow loading is more of an annoyance than anything.
 
-**2. Usability (Ease of use)**
+
+**2. Usability (P1)**
 
 _A first time user should be able to create and save a new entry without any training or documentation, using no more than three clicks from opening the software._
 
+> This is priority 1 because if the software is hard to use, the end user is more likely to abandon use, which directly impacts the business requirement. The less friction, the better.
 
-**3. Reliability (Data persistence & integrity)**
+
+**3. Reliability (P1)**
 
 _All entries that are created, edited or deleted should be written to storage immediately. In addition, data must remain available even after software shutdown and restart._
+
+> This is priority 1 because it directly impacts the core value of the software. If entries vanish (like the napkin in the scenario), trust breaks and any good habits die out. 
 
 -------------------------------------------------------------------------------------------
 
