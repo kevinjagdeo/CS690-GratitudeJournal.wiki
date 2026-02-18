@@ -1,0 +1,5 @@
+Here are some mockups of what the software should look like. These are subject to change, however the main elements should remain the same.
+
+## Main Page
+
+<img width="641" height="772.5" alt="image" src="https://github.com/user-attachments/assets/8463a245-d00b-4369-a369-a04dcfb35f79" />
