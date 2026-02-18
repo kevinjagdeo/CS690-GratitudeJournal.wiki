@@ -103,3 +103,10 @@ _All entries that are created, edited or deleted should be written to storage im
 **1. The UI will be console based**
 
 **2. You have to use the latest version of dotnet (10 currently)**
+
+
+-------------------------------------------------------------------------------------------
+
+## Prototype ##
+
+The prototype of the software can be viewed [here](https://github.com/kevinjagdeo/CS690-GratitudeJournal/wiki/Prototype), which includes the main screen, history view, and settings page.
