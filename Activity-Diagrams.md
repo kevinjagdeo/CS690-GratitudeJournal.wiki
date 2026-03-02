@@ -1,3 +1,7 @@
+Here are the activity diagrams for each use case, followed by the user interface design.
+
+# Activity Diagrams
+
 ## UC1: Create a gratitude entry
 
 <img width="313" height="328" alt="image" src="https://github.com/user-attachments/assets/4a41d884-0638-4fba-90a9-f96fb8ac0110" />
@@ -21,3 +25,6 @@
 ## UC5: Search or filter entries
 
 <img width="358" height="663" alt="image" src="https://github.com/user-attachments/assets/0b7dd1fa-6150-4fc9-8c20-e136e0c8a7ba" />
+
+
+# User Interface Design
