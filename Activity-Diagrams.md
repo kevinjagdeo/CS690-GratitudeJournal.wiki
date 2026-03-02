@@ -28,3 +28,6 @@ Here are the activity diagrams for each use case, followed by the user interface
 
 
 # User Interface Design
+
+## UC1:
+
