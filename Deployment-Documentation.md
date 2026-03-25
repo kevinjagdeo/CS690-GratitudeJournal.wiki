@@ -12,6 +12,8 @@ Check SDK version:
 2. Open release tag `v1.0.0`
 3. Download `CS690-GratitudeJournal-v1.0.0.zip` from Assets
 
+Or click [this link](https://github.com/kevinjagdeo/CS690-GratitudeJournal/releases/tag/v1.0.0) and download the zip.
+
 ## 2. Extract Zip
 Extract the zip to a local folder.
 
