@@ -61,3 +61,42 @@ If validation fails, app shows errors and returns to menu after Enter.
 * Notes must be 500 characters or fewer.
 
 
+## UC2: View Past Entries
+
+### Goal
+
+View previously saved entries and open one for details.
+
+### Steps
+
+1. From main menu, enter `2`.
+2. Choose sort:
+* `1` = Newest first (default)
+* `2` = Oldest first
+3. App displays:
+* `[Recent Entries - Newest to Oldest]` or
+* `[Recent Entries - Oldest to Newest]`
+4. Each row appears as:
+* `# 003 | 2026-03-01 | "First gratitude item"`
+5. At prompt:
+* `[Enter # to open entry, 0 to go back] >`
+6. Enter an entry number to open full details, or `0` to return.
+
+
+### Entry Detail View
+
+When opened, app shows:
+* Entry number
+* Date
+* All gratitude items
+* Notes (if present)
+* Saved timestamp (UTC)
+
+
+### Notes
+
+* If there are no saved entries, UC2 shows: No entries found.
+* Data persists in local file storage between runs.
+
+
+
