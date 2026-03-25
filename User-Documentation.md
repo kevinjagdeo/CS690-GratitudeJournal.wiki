@@ -6,6 +6,8 @@ This version supports:
 
 The app is console-based and stores entries locally so they remain available after restart.
 
+This user guide applies to release v1.0.0 installed from the GitHub release zip (CS690-GratitudeJournal-v1.0.0.zip).
+
 
 ## Main Menu
 When the app starts, you will see:
