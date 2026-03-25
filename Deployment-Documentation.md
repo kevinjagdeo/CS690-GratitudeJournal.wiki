@@ -20,7 +20,7 @@ Example extracted folder:
 
 
 ## 3. Open Terminal in Project Folder
-    cd CS690-GratitudeJournal-v1.0.0/GratitudeJournalProject
+    cd CS690-GratitudeJournal-v1.0.0/GratitudeJournal
 
 
 ## 4. Restore and Build
@@ -29,7 +29,7 @@ Example extracted folder:
 
 
 ## 5. Run Application
-    dotnet run --project GratitudeJournal/GratitudeJournal.csproj
+    dotnet run --project GratitudeJournal.csproj
 
 
 ## Successful Deployment Check
