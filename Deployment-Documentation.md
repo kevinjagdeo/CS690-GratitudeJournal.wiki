@@ -30,7 +30,11 @@ Example extracted folder:
     dotnet build GratitudeJournalProject.sln
 
 
-## 5. Run Application
+## 5. Run Tests
+    dotnet test GratitudeJournalProject.sln
+
+
+## 6. Run Application
     dotnet run --project GratitudeJournal/GratitudeJournal.csproj
 
 
@@ -53,8 +57,9 @@ Entries and reminder settings persist between runs.
 
 ## Troubleshooting
 1. If `dotnet` command is not found, install .NET 10 SDK and restart terminal.
-2. If restore/build fails, rerun:
+2. If restore/build/test fails, rerun:
 * `dotnet restore GratitudeJournalProject.sln`
 * `dotnet build GratitudeJournalProject.sln`
+* `dotnet test GratitudeJournalProject.sln`
 3. Make sure terminal is inside:
 * `.../GratitudeJournalProject`
