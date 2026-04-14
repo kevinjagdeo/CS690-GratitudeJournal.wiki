@@ -9,20 +9,20 @@ Check SDK version:
 
 ## 1. Download Release Zip
 1. Go to: `https://github.com/kevinjagdeo/CS690-GratitudeJournal/releases`
-2. Open release tag `v1.0.0`
-3. Download `CS690-GratitudeJournal-v1.0.0.zip` from Assets
+2. Open release tag `v2.0.0`
+3. Download `CS690-GratitudeJournal-v2.0.0.zip` from Assets
 
-Or click [this link](https://github.com/kevinjagdeo/CS690-GratitudeJournal/releases/tag/v1.0.0) and download the zip.
+Or click [this link](https://github.com/kevinjagdeo/CS690-GratitudeJournal/releases/tag/v2.0.0) and download the zip.
 
 ## 2. Extract Zip
 Extract the zip to a local folder.
 
 Example extracted folder:
-* `CS690-GratitudeJournal-v1.0.0/`
+* `CS690-GratitudeJournal-v2.0.0/`
 
 
 ## 3. Open Terminal in Project Folder
-    cd CS690-GratitudeJournal-v1.0.0/GratitudeJournal
+    cd CS690-GratitudeJournal-v2.0.0/GratitudeJournalProject
 
 
 ## 4. Restore and Build
@@ -31,7 +31,7 @@ Example extracted folder:
 
 
 ## 5. Run Application
-    dotnet run --project GratitudeJournal.csproj
+    dotnet run --project GratitudeJournal/GratitudeJournal.csproj
 
 
 ## Successful Deployment Check
@@ -40,14 +40,15 @@ If deployment is successful, this menu appears:
     ==================== Gratitude Journal ====================
 
     Select an option:
-    1. New Entry   2. View Entries   0. Exit
+    1. New Entry   2. View Entries   3. Edit/Delete Entry   4. Settings   0. Exit
 
 
 ## Data Persistence
 On first saved entry, the app creates:
 * `GratitudeJournalProject/data/entries.txt`
+* `GratitudeJournalProject/data/settings.txt`
 
-Entries persist between runs.
+Entries and reminder settings persist between runs.
 
 
 ## Troubleshooting
