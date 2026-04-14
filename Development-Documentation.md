@@ -2,16 +2,30 @@
 * Language: C#
 * Platform: .NET 10
 * UI: Console application
+* Testing: xUnit (`dotnet test`)
 
 ## Solution / Project Layout
 * `GratitudeJournalProject/GratitudeJournalProject.sln`
 * `GratitudeJournalProject/GratitudeJournal/GratitudeJournal.csproj`
 * `Program.cs`: app entry point
-* `ConsoleUI.cs`: menu and interaction flows (UC1, UC2, UC3, UC4)
+* `ConsoleUI.cs`: main menu routing and orchestration
+* `EntryUI.cs`: entry-related UI flows (create/view/open/edit/delete)
+* `ReminderUI.cs`: reminder/settings UI flows
+* `ConsoleHelpers.cs`: shared console utility helpers
 * `DataManager.cs`: validation, sorting, load/save orchestration, reminder configuration
 * `Domain.cs`: domain models (`GratitudeEntry`, `ReminderSettings`)
 * `FileSaver.cs`: file read/write helper
 
+## Test Project Layout
+* `GratitudeJournalProject/GratitudeJournal.Tests/GratitudeJournal.Tests.csproj`
+* `DataManagerTests.cs`: core logic tests for entries/reminders
+* `FileSaverTests.cs`: file persistence helper tests
+* `DomainTests.cs`: domain model constructor/property tests
+* `ConsoleHelpersTests.cs`: console helper input tests
+* `EntryUITests.cs`: create and delete UI flow tests
+* `ReminderUITests.cs`: reminder settings/trigger UI flow tests
+* `TestWorkingDirectoryScope.cs`: test helper for isolated temp working directories
+* `ConsoleIoScope.cs`: test helper for console input/output redirection
 
 ## Runtime Data
 * Data file path: `GratitudeJournalProject/data/entries.txt`
@@ -22,39 +36,37 @@
 * Reminder settings format:
 `enabledFlag||HH:mm`
 
-
 ## Implemented Use Cases and FR Mapping
 ### UC1: Create a gratitude entry
-* FR1.1 New entry form: `ConsoleUI.ShowCreateEntry()`
+* FR1.1 New entry form: `EntryUI.ShowCreateEntry()` / `EntryUI.ShowCreateEntryForDate()`
 * FR1.2 Save entry: `DataManager.AddEntry() + SynchronizeEntries()`
 * FR1.3 Validate entry: `DataManager.ValidateEntry()`
 
 ### UC2: View past entries
-* FR2.1 History list: `ConsoleUI.ShowHistory()`
+* FR2.1 History list: `EntryUI.ShowHistory()`
 * FR2.2 Sort entries by date: `DataManager.GetEntriesSorted(bool newestFirst)`
 
 ### UC3: Edit or delete a past entry
-* FR3.1 Open existing entry: `ConsoleUI.ShowEditDeleteMenu()` and entry open flow in `ShowHistory()`
-* FR3.2 Edit entry: `ConsoleUI.EditEntry()` + `DataManager.UpdateEntry()`
-* FR3.3 Delete entry: `ConsoleUI.DeleteEntry()` + `DataManager.DeleteEntry()`
+* FR3.1 Open existing entry: `EntryUI.ShowHistory()` and `EntryUI.ShowEditDeleteMenu()`
+* FR3.2 Edit entry: `EntryUI.EditEntry()` + `DataManager.UpdateEntry()`
+* FR3.3 Delete entry: `EntryUI.DeleteEntry()` + `DataManager.DeleteEntry()`
 
 ### UC4: Daily reminder to add a journal entry
-* FR4.1 Configure reminder time: `ConsoleUI.ShowReminderSettings()` + `DataManager.ConfigureReminder()`
-* FR4.2 Trigger notification: `ConsoleUI.CheckAndTriggerReminder()` + `DataManager.ShouldTriggerReminder()`
-* FR4.3 Open current date on click/tap (console equivalent): `ConsoleUI.ShowCreateEntryForDate()` from reminder prompt
+* FR4.1 Configure reminder time: `ReminderUI.ShowSettings()` + `DataManager.ConfigureReminder()`
+* FR4.2 Trigger notification: `ReminderUI.CheckAndTriggerReminder()` + `DataManager.ShouldTriggerReminder()`
+* FR4.3 Open current date on click/tap (console equivalent): `ReminderUI.CheckAndTriggerReminder()` calling `EntryUI.ShowCreateEntryForDate()`
 
-
-## Build and Run
+## Build, Run, and Test
 
 From repository root:
 
     cd GratitudeJournalProject
     dotnet restore GratitudeJournalProject.sln
     dotnet build GratitudeJournalProject.sln
+    dotnet test GratitudeJournalProject.sln
     dotnet run --project GratitudeJournal/GratitudeJournal.csproj
-
 
 ## Iteration 2 Scope Notes
 * Implemented: UC1, UC2, UC3, UC4.
 * Not implemented yet: UC5.
-* No automated tests yet.
+* Automated tests are now included and pass with `dotnet test`.
