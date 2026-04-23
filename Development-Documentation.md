@@ -9,20 +9,20 @@
 * `GratitudeJournalProject/GratitudeJournal/GratitudeJournal.csproj`
 * `Program.cs`: app entry point
 * `ConsoleUI.cs`: main menu routing and orchestration
-* `EntryUI.cs`: entry-related UI flows (create/view/open/edit/delete)
+* `EntryUI.cs`: entry-related UI flows (create/view/open/edit/delete/search/filter)
 * `ReminderUI.cs`: reminder/settings UI flows
 * `ConsoleHelpers.cs`: shared console utility helpers
-* `DataManager.cs`: validation, sorting, load/save orchestration, reminder configuration
+* `DataManager.cs`: validation, sorting, search/filter logic, load/save orchestration, reminder configuration
 * `Domain.cs`: domain models (`GratitudeEntry`, `ReminderSettings`)
 * `FileSaver.cs`: file read/write helper
 
 ## Test Project Layout
 * `GratitudeJournalProject/GratitudeJournal.Tests/GratitudeJournal.Tests.csproj`
-* `DataManagerTests.cs`: core logic tests for entries/reminders
+* `DataManagerTests.cs`: core logic tests for entries/reminders/search/filter
 * `FileSaverTests.cs`: file persistence helper tests
 * `DomainTests.cs`: domain model constructor/property tests
 * `ConsoleHelpersTests.cs`: console helper input tests
-* `EntryUITests.cs`: create and delete UI flow tests
+* `EntryUITests.cs`: create/delete/search-filter UI flow tests
 * `ReminderUITests.cs`: reminder settings/trigger UI flow tests
 * `TestWorkingDirectoryScope.cs`: test helper for isolated temp working directories
 * `ConsoleIoScope.cs`: test helper for console input/output redirection
@@ -56,6 +56,11 @@
 * FR4.2 Trigger notification: `ReminderUI.CheckAndTriggerReminder()` + `DataManager.ShouldTriggerReminder()`
 * FR4.3 Open current date on click/tap (console equivalent): `ReminderUI.CheckAndTriggerReminder()` calling `EntryUI.ShowCreateEntryForDate()`
 
+### UC5: Search or filter entries
+* FR5.1 Keyword search: `EntryUI.ShowSearchFilterMenu()` + `DataManager.SearchEntries()` keyword filter
+* FR5.2 Date range filter: `EntryUI.ShowSearchFilterMenu()` + `DataManager.SearchEntries()` date filtering + `DataManager.IsValidDateRange()`
+* FR5.3 Combined filters: `EntryUI.ShowSearchFilterMenu()` + `DataManager.SearchEntries()` combined keyword and date range filtering
+
 ## Build, Run, and Test
 
 From repository root:
@@ -66,7 +71,7 @@ From repository root:
     dotnet test GratitudeJournalProject.sln
     dotnet run --project GratitudeJournal/GratitudeJournal.csproj
 
-## Iteration 2 Scope Notes
-* Implemented: UC1, UC2, UC3, UC4.
-* Not implemented yet: UC5.
-* Automated tests are now included and pass with `dotnet test`.
+## Iteration 3 Scope Notes
+* Implemented: UC1, UC2, UC3, UC4, UC5.
+* All planned functional requirements are now implemented.
+* Automated tests are included and pass with `dotnet test`.
