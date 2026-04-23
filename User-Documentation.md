@@ -5,10 +5,11 @@ This version supports:
 * UC2: View past entries
 * UC3: Edit or delete a past entry
 * UC4: Daily reminder to add a journal entry
+* UC5: Search or filter entries
 
 The app is console-based and stores entries locally so they remain available after restart.
 
-This user guide applies to release v2.0.0 installed from the GitHub release zip (CS690-GratitudeJournal-v2.0.0.zip).
+This user guide applies to release v3.0.0 installed from the GitHub release zip (CS690-GratitudeJournal-v3.0.0.zip).
 
 
 ## Main Menu
@@ -17,13 +18,14 @@ When the app starts, you will see:
     ==================== Gratitude Journal ====================
 
     Select an option:
-    1. New Entry   2. View Entries   3. Edit/Delete Entry   4. Settings   0. Exit
+    1. New Entry   2. View Entries   3. Edit/Delete Entry   4. Search/Filter   5. Settings   0. Exit
     >
 
 * Enter `1` for UC1
 * Enter `2` for UC2
 * Enter `3` for UC3
-* Enter `4` for UC4
+* Enter `4` for UC5
+* Enter `5` for UC4
 * Enter `0` to exit
 
 
@@ -154,7 +156,7 @@ Allow the user to configure a reminder time and prompt them to create today’s 
 
 ### Steps
 
-1. From main menu, enter `4`.
+1. From main menu, enter `5`.
 2. App opens:
 * `[Reminder Settings]`
 3. Options:
@@ -190,8 +192,62 @@ If user enters `Y` at reminder prompt, app opens a new entry flow directly for t
 This is the console equivalent of “open current date on click/tap.”
 
 
+## UC5: Search or Filter Entries
+
+### Goal
+
+Allow the user to search entries using keyword and/or date range filters.
+
+### Steps
+
+1. From main menu, enter `4`.
+2. App shows:
+* `[Search / Filter Entries]`
+* `Leave any field blank to skip that filter.`
+3. Enter optional filters:
+* `Keyword:`
+* `Start date (yyyy-MM-dd):`
+* `End date (yyyy-MM-dd):`
+4. Choose sort:
+* `1` = Newest first (default)
+* `2` = Oldest first
+5. App displays:
+* `[Search Results]`
+6. Each result row appears as:
+* `# 003 | 2026-03-01 | "First gratitude item"`
+7. At prompt:
+* `[Enter # to open entry, 0 to go back] >`
+8. Enter an entry number to open full details, or `0` to return.
+
+### Keyword Search
+
+Keyword filter matches text in:
+* Gratitude items
+* Notes
+
+Matching is case-insensitive.
+
+### Date Range Filter
+
+Start and end dates are optional.
+* If only start date is given, results include entries on/after start date.
+* If only end date is given, results include entries on/before end date.
+* If both are given, results include entries within the range.
+
+### Combined Filters
+
+Keyword and date range filters can be used together.
+Results include only entries that satisfy all entered filters.
+
+### Date Range Validation
+
+If start date is later than end date, app shows an error:
+
+    Start date cannot be later than end date.
+
+
 ### Notes
 
-* If there are no saved entries, UC2 shows: No entries found.
+* If there are no saved entries, UC2/UC3/UC5 shows: No entries found.
 * Data persists in local file storage between runs.
 * Reminder settings also persist between runs.
